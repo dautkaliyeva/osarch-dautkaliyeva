@@ -1,0 +1,30 @@
+=== 7: Count dll files === 
+3323
+=== 12: Route to 8.8.8.8 === 
+
+Tracing route to 8.8.8.8 over a maximum of 30 hops
+
+  1    <1 ms    <1 ms    <1 ms  192.168.64.1 
+  2   458 ms   217 ms    76 ms  192.168.8.1 
+  3     *        *        *     Request timed out.
+  4     *        *        *     Request timed out.
+  5   201 ms   371 ms   619 ms  217.76.65.9 
+  6     *        *        *     Request timed out.
+  7   440 ms   254 ms   156 ms  217.76.64.5 
+  8   627 ms   211 ms   642 ms  92.47.144.145 
+  9   275 ms   172 ms   211 ms  95.59.170.132 
+ 10   278 ms   265 ms   394 ms  95.59.172.43 
+ 11   751 ms   274 ms   171 ms  82.200.159.199 
+ 12   338 ms   197 ms   224 ms  74.125.48.28 
+ 13   236 ms   343 ms   413 ms  142.251.231.209 
+ 14  1330 ms   243 ms   809 ms  142.251.64.181 
+ 15   265 ms   260 ms   289 ms  8.8.8.8 
+
+Trace complete.
+=== 13: Who listens on port 135 === 
+  TCP    0.0.0.0:135            0.0.0.0:0              LISTENING       884
+  TCP    [::]:135               [::]:0                 LISTENING       884
+=== 17: Files in Windows Logs === 
+=== 19: Robocopy dojo === 
+
+ Log File : C:\dojo\evidence\robocopy.log
