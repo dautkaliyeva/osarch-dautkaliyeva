@@ -1,0 +1,15 @@
+Connecting as bandit5...
+                         _                     _ _ _   
+                        | |__   __ _ _ __   __| (_) |_ 
+                        | '_ \ / _` | '_ \ / _` | | __|
+                        | |_) | (_| | | | | (_| | | |_ 
+                        |_.__/ \__,_|_| |_|\__,_|_|\__|
+                                                       
+
+                      This is an OverTheWire game server. 
+            More information on http://www.overthewire.org/wargames
+
+backend: gibson-0
+bandit5@bandit.labs.overthewire.org's password: 
+g gfgt    script -q evidence/script-run-level-5.txt ./scripts/bandit.sh 5
+^C
