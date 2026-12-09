@@ -1,0 +1,7 @@
+Configuration for interface "Ethernet"
+    DHCP enabled:                         No
+    IP Address:                           192.168.1.20
+    Subnet Prefix:                        192.168.1.0/24 (mask 255.255.255.0)
+    Default Gateway:                      192.168.1.1
+    DNS servers configured through DHCP:  None
+    Statically Configured DNS Servers:    8.8.8.8
