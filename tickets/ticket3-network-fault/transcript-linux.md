@@ -4,7 +4,8 @@
 | :--- | :--- | :--- | :--- |
 | `ip addr` | An address in 192.168.1.x | yes, 192.168.1.15/24 | Interface is up and DHCP answered. Layer 1 and 2 are fine. |
 | `ping -c 4 google.com` | Reply | Temporary failure in name resolution | **Dead end:** The error mentions DNS, but I need to check routing first to rule out IP issues. |
-| `ping -c 4 8.8.8.8` | Reply | 100% packet loss | Nothing leaves the gateway. The issue is routing, not DNS. |
+| `sudo systemctl restart systemd-resolved` | DNS fixed | (no output) | **Dead end:** DNS restarted, but `ping 8.8.8.8` still fails. The issue is not DNS. |
+| `ping -c 4 8.8.8.8` | Reply | 100% packet loss | Nothing leaves the gateway. The issue is routing. |
 | `ip route` | default via 192.168.1.1 | (no default route shown) | There it is. The default route is missing. The machine doesn't know where to send outside traffic. |
 | `sudo ip route add default via 192.168.1.1` | Command executes | (no output) | **Temporary fix applied.** Let's test connectivity. |
 | `ping -c 4 8.8.8.8` | Reply | Reply, 12 ms | Internet works now. But this will not survive a reboot. |
